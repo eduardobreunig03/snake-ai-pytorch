@@ -1,0 +1,12 @@
+{
+  "level": 3,
+  "lr": 0.001,
+  "gamma": 0.9,
+  "epsilon_start": 80,
+  "epsilon_ceiling": 200,
+  "batch_size": 1000,
+  "hidden_size": 256,
+  "record": 13,
+  "n_games": 80,
+  "saved_at": "2026-03-20 14:20"
+}

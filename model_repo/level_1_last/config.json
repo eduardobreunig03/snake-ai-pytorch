@@ -1,0 +1,14 @@
+{
+  "level": 1,
+  "lr": 0.001161,
+  "gamma": 0.866333,
+  "epsilon_start": 85,
+  "epsilon_ceiling": 210,
+  "batch_size": 1000,
+  "hidden_size": 256,
+  "reward_eat": 14,
+  "reward_collision": -10,
+  "record": 1,
+  "n_games": 4,
+  "saved_at": "2026-03-22 17:13"
+}
